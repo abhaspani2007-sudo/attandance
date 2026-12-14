@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Register",
+  "description": "Clean, filterable attendance list showing Roll No, Section, Subject, Date, and Attendance Status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
